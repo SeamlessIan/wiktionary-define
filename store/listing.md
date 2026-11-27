@@ -74,6 +74,10 @@ Saves the user's settings (lookup trigger and popup placement).
 
 `logo-300.png` (300x300, for the Edge Add-ons store logo field)
 
+## Promo tile (Chrome)
+
+`promo-440x280.png` (small promotional image, required by the Chrome Web Store)
+
 ## Package
 
 Zip the contents of the `extension` folder (manifest.json at the root of the zip) and upload it.
