@@ -15,11 +15,11 @@ A small browser extension for Microsoft Edge and Google Chrome: double-click any
 
 ## Install
 
-**From source (developer mode):**
+**Developer mode (until the store listings are live):**
 
-1. Download or clone this repository.
+1. Download [wiktionary-define.zip](https://github.com/SeamlessIan/wiktionary-define/raw/main/dist/wiktionary-define.zip) and unzip it to a folder you will keep. (Or clone this repository and use the `extension` folder.)
 2. Open `edge://extensions` (or `chrome://extensions`) and turn on **Developer mode**.
-3. Click **Load unpacked** and select the `extension` folder.
+3. Click **Load unpacked** and select the unzipped folder (the one containing `manifest.json`).
 4. Reload any tabs that were already open.
 
 Store listings: coming soon.
@@ -41,6 +41,7 @@ The extension collects no data. The only information that leaves your browser is
 
 ```
 extension/   the extension itself (Manifest V3, no build step)
+dist/        wiktionary-define.zip, the packaged extension for download
 test/        parser tests against fixture pages (Node + jsdom)
 store/       store listing text and screenshots
 docs/        GitHub Pages site (privacy policy)
