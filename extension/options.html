@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wiktionary Define options</title>
+<style>
+  body { font: 14px/1.5 system-ui, "Segoe UI", sans-serif; margin: 16px; min-width: 320px; color-scheme: light dark; }
+  h1 { font-size: 15px; margin: 0 0 10px; }
+  label { display: block; margin: 6px 0; cursor: pointer; }
+  p { font-size: 12.5px; opacity: .75; margin: 12px 0 0; }
+  #saved { font-size: 12px; opacity: 0; transition: opacity .2s; }
+</style>
+</head>
+<body>
+  <h1>Show the definition popup when...</h1>
+  <label><input type="radio" name="trigger" value="dblclick"> I double-click a word</label>
+  <label><input type="radio" name="trigger" value="alt"> I hold Alt and double-click a word</label>
+  <label><input type="radio" name="trigger" value="menu"> I choose "Define" from the right-click menu only</label>
+  <h1 style="margin-top:16px">Placement</h1>
+  <label><input type="checkbox" id="avoid"> Keep the popup clear of Edge's mini menu (turn off if you hide the mini menu)</label>
+  <span id="saved">Saved</span>
+  <p>The right-click "Define" item is always available, and it also works on multi-word phrases.</p>
+  <script src="options.js"></script>
+</body>
+</html>

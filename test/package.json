@@ -1,0 +1,6 @@
+{
+  "name": "wiktionary-define-tests",
+  "private": true,
+  "scripts": { "test": "node test.js && node test_kaikki.js" },
+  "devDependencies": { "jsdom": "^24.0.0" }
+}
